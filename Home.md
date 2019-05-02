@@ -7,3 +7,5 @@ Este es mi proyecto personal para crear un juego RPG en QBasic usando QB64.
 Mi canal de youtube: draculinio
 
 Twitter: @PabloSoifer1
+
+[Codigos de elementos](codigos_de_elementos)
